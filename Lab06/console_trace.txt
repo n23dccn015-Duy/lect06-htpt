@@ -1,0 +1,51 @@
+Thiên về đọc | N=5, NR=1, NW=5
+NR + NW = 6 > 5, 2 × NW = 10 > 5
+Đọc chịu được 4 nút lỗi. Ghi chịu được 0 nút lỗi.
+WRITE profile = An (v1) → ACK [1, 2, 3, 4, 5]
+READ  profile [S5=v1] → An (v1)
+Dừng các nút [1]
+WRITE bị từ chối vì chỉ còn 4/5 phiếu cần thiết
+READ  profile [S5=v1] → An (v1)
+Khởi động lại các nút, giữ dữ liệu cũ.
+READ  profile [S5=v1] → An (v1)
+
+Cân bằng | N=5, NR=3, NW=3
+NR + NW = 6 > 5, 2 × NW = 6 > 5
+Đọc chịu được 2 nút lỗi. Ghi chịu được 2 nút lỗi.
+WRITE profile = An (v1) → ACK [1, 2, 3]
+READ  profile [S5=v0, S4=v0, S3=v1] → An (v1)
+Dừng các nút [1, 2]
+WRITE profile = Bình (v2) → ACK [3, 4, 5]
+READ  profile [S5=v2, S4=v2, S3=v2] → Bình (v2)
+Khởi động lại các nút, giữ dữ liệu cũ.
+READ  profile [S5=v2, S4=v2, S3=v2] → Bình (v2)
+
+Thiên về ghi | N=5, NR=5, NW=3
+NR + NW = 8 > 5, 2 × NW = 6 > 5
+Đọc chịu được 0 nút lỗi. Ghi chịu được 2 nút lỗi.
+WRITE profile = An (v1) → ACK [1, 2, 3]
+READ  profile [S5=v0, S4=v0, S3=v1, S2=v1, S1=v1] → An (v1)
+Dừng các nút [1, 2]
+WRITE profile = Bình (v2) → ACK [3, 4, 5]
+READ bị từ chối vì chỉ còn 3/5 phiếu cần thiết
+Khởi động lại các nút, giữ dữ liệu cũ.
+READ  profile [S5=v2, S4=v2, S3=v2, S2=v1, S1=v1] → Bình (v2)
+
+Mất đa số | N=5, NR=3, NW=3
+NR + NW = 6 > 5, 2 × NW = 6 > 5
+Đọc chịu được 2 nút lỗi. Ghi chịu được 2 nút lỗi.
+WRITE profile = An (v1) → ACK [1, 2, 3]
+READ  profile [S5=v0, S4=v0, S3=v1] → An (v1)
+Dừng các nút [1, 2, 3]
+WRITE bị từ chối vì chỉ còn 2/3 phiếu cần thiết
+READ bị từ chối vì chỉ còn 2/3 phiếu cần thiết
+Khởi động lại các nút, giữ dữ liệu cũ.
+READ  profile [S5=v0, S4=v0, S3=v1] → An (v1)
+
+Từ chối N=5, NR=2, NW=2. NR + NW phải lớn hơn N. NW phải lớn hơn N/2
+
+Từ chối N=5, NR=2, NW=3. NR + NW phải lớn hơn N
+
+Từ chối N=5, NR=4, NW=2. NW phải lớn hơn N/2
+
+Hoàn thành Lab 06.

@@ -1,0 +1,18 @@
+LAB 06 — GIFFORD QUORUM KEY-VALUE STORE
+
+Cần Python 3.9 trở lên. Nhấp đúp run.bat để chạy các ví dụ có sẵn.
+Để thay đổi cấu hình, mở CMD tại Lab06 và chọn một lệnh sau.
+
+    run.bat --n 7 --nr 3 --nw 5 --fail 2
+    run.bat --n 7 --nr 3 --nw 5 --fail 3
+
+Với N = 7, NR = 3 và NW = 5, hệ thống ghi được khi còn 5 nút.
+Nếu 3 nút dừng, hệ thống còn đủ phiếu đọc và thiếu một phiếu ghi.
+
+Mỗi nút có một phiếu. NR + NW > N bảo đảm một lần đọc gặp ít nhất
+một nút của lần ghi gần nhất. 2 × NW > N bảo đảm hai tập ghi giao nhau.
+Chương trình chọn phiên bản lớn nhất trong các phản hồi đọc.
+v0 biểu thị nút chưa nhận dữ liệu cho khóa đó.
+
+Mô hình dùng một client ghi tuần tự, giữ dữ liệu trong RAM và kiểm tra
+đủ phiếu trước khi cập nhật. Nút tạm dừng giữ nguyên dữ liệu khi trở lại.
