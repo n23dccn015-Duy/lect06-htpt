@@ -10,25 +10,7 @@ Học viện Công nghệ Bưu chính Viễn thông - Phân viện Thành phố 
 
 Xây dựng bộ kiểm tra cấu hình quorum với N bản sao, mỗi bản sao một phiếu. Kiểm tra đồng thời NR + NW > N và NW > N/2. Mô phỏng các cấu hình thiên đọc, cân bằng, thiên ghi và khi nút dừng. Ghi log và giải thích sự đánh đổi giữa số phiếu đọc, ghi và khả năng chịu lỗi.
 
-[Mã nguồn](Lab06/code/) · [Nhật ký chạy](Lab06/console_trace.txt) · [Báo cáo thiết kế](B%C3%A1o%20C%C3%A1o.docx)
-
-<details>
-<summary>Đề bài gốc và tiêu chí chấm · Nhóm 1, dòng 8 trong bảng giao bài</summary>
-
-**Quorum-Based Key-Value Store (Voting Rules)**<br>
-Python, Java, or Go
-
-Implement and validate Gifford's quorum inequalities (NR + NW > N and NW > N/2) across simulated read/write configs.
-
-Quorum validator script, read-heavy vs. balanced test cases, console trace.
-
-- Gifford Quorum Inequality Validation (45%): Correct enforcement of NR + NW > N and NW > N/2 overlap rules.
-- Read/Write Configuration Tests (35%): Demonstrates read-heavy, write-heavy, and crash-tolerance scenarios.
-- Documentation & Trace Output (20%): Clear console output and concise explanation of quorum trade-offs.
-
-</details>
-
-Nội dung thực hành theo tài liệu Lecture 06, trang 41–42 của tệp PDF.
+[Mã nguồn](Lab06/code/) · [Nhật ký chạy](Lab06/console_trace.txt) · [Báo cáo thiết kế](B%C3%A1o%20C%C3%A1o.pdf)
 
 ## Cài đặt và chạy
 
